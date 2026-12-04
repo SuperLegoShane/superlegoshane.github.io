@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+	<body>
+    	<p><a href="index.html">Back</a></p>
+  	</body>
+
+	<head>
+		<title>Fancify Shamcify</title>
+		<script src="fancifymytext.js" defer></script>
+	</head>
+
+	<body>
+		<h1>Fancify my Text</h1>
+
+		<fieldset>
+			<legend>Text</legend>
+			<textarea id="text-area" rows="4" cols="30"></textarea>
+		</fieldset>
+
+		<fieldset>
+			<legend>Fancify</legend>
+			<button type="button" onclick="makeBigger()">Bigger!</button>
+			<button type="button" onclick="mooText()">Moo</button>
+			<br>
+			<label>
+				<input id="fancy-shmancy" type="radio" name="text-style"
+					onchange="updateTextStyle()">
+				FancyShmancy
+			</label>
+			<label>
+				<input id="boring-betty" type="radio" name="text-style" checked
+					onchange="updateTextStyle()">
+				BoringBetty
+			</label>
+		</fieldset>
+	</body>
+</html>
